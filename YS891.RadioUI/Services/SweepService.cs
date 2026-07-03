@@ -17,7 +17,7 @@ namespace YS891.RadioUI.Services
 
         public long Hz { get; }
 
-        /// <summary>Raw S-meter value, 0–255.</summary>
+        /// <summary>Raw S-meter value, 0-255.</summary>
         public int Raw { get; }
 
         /// <summary>The radio's squelch-open/busy flag at this frequency (only read when asked).</summary>
@@ -27,7 +27,7 @@ namespace YS891.RadioUI.Services
     /// <summary>
     /// One-shot band scope: steps the VFO across a span reading the S-meter at each
     /// stop. The FT-891 cannot stream spectrum over CAT, so this is the only honest
-    /// way to draw one — it interrupts receive, which is why the caller pauses the
+    /// way to draw one  -  it interrupts receive, which is why the caller pauses the
     /// monitor and shows a banner. The original frequency is restored on every exit
     /// path, including cancellation.
     /// </summary>
@@ -58,7 +58,7 @@ namespace YS891.RadioUI.Services
             }
             finally
             {
-                // Never strand the operator off-frequency — restore even when cancelled.
+                // Never strand the operator off-frequency  -  restore even when cancelled.
                 await cat.SetVfoAFrequencyAsync(restore, CancellationToken.None);
             }
         }

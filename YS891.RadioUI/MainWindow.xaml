@@ -4,7 +4,7 @@
         xmlns:controls="clr-namespace:YS891.RadioUI.Controls"
         xmlns:views="clr-namespace:YS891.RadioUI.Views"
         xmlns:conv="clr-namespace:YS891.RadioUI.Converters"
-        Title="YS891 Radio UI — Yaesu FT-891"
+        Title="YS891 Radio UI  -  Yaesu FT-891"
         Width="1240" Height="720"
         MinWidth="1080" MinHeight="620"
         Background="{StaticResource BezelBrush}">
@@ -32,7 +32,7 @@
                                Foreground="{StaticResource ButtonTextBrush}" VerticalAlignment="Center" />
                     <TextBlock Text="  FT-891" FontFamily="Segoe UI" FontWeight="Light" FontSize="16"
                                Foreground="{StaticResource LcdDimTextBrush}" VerticalAlignment="Center" />
-                    <TextBlock Text="  HF/50 MHz TRANSCEIVER — FULL FEATURE DEMO" FontSize="9"
+                    <TextBlock Text="  HF/50 MHz TRANSCEIVER  -  FULL FEATURE DEMO" FontSize="9"
                                Foreground="{StaticResource LcdDimTextBrush}" VerticalAlignment="Center" Margin="6,4,0,0" />
                 </StackPanel>
                 <StackPanel Orientation="Horizontal" DockPanel.Dock="Right" HorizontalAlignment="Right">
@@ -75,7 +75,7 @@
                                 <controls:RotaryDial x:Name="MultiKnob" Width="92" Height="92" />
                                 <Button Content="{Binding MultiText}" Style="{StaticResource PanelButton}"
                                         Command="{Binding MultiSelectCommand}" Margin="0,8,0,0"
-                                        ToolTip="MULTI — click to select AF / RF / MIC / SQL / PWR, turn knob to adjust" />
+                                        ToolTip="MULTI  -  click to select AF / RF / MIC / SQL / PWR, turn knob to adjust" />
                             </StackPanel>
 
                             <UniformGrid Grid.Row="1" Columns="2" Margin="0,16,0,0">
@@ -161,7 +161,7 @@
                                         <Border Background="#B00A1014" CornerRadius="3"
                                                 Visibility="{Binding IsSweeping, Converter={StaticResource VisibleWhenTrue}}">
                                             <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
-                                                <TextBlock Text="SCANNING — RECEIVE INTERRUPTED" FontFamily="Consolas"
+                                                <TextBlock Text="SCANNING  -  RECEIVE INTERRUPTED" FontFamily="Consolas"
                                                            FontSize="14" Foreground="{StaticResource IndicatorOnBrush}"
                                                            HorizontalAlignment="Center" />
                                                 <Button Content="CANCEL (Esc)" Style="{StaticResource PanelButton}"
@@ -176,15 +176,15 @@
                             <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,10,0,0">
                                 <Button Content="A/B" Style="{StaticResource SoftKey}" Margin="3,0"
                                         Command="{Binding SwapVfosCommand}" ToolTip="Swap VFO A and B" />
-                                <Button Content="A▶B" Style="{StaticResource SoftKey}" Margin="3,0"
+                                <Button Content="AB" Style="{StaticResource SoftKey}" Margin="3,0"
                                         Command="{Binding CopyVfoAToBCommand}" ToolTip="Copy VFO A to B" />
-                                <Button Content="B▶A" Style="{StaticResource SoftKey}" Margin="3,0"
+                                <Button Content="BA" Style="{StaticResource SoftKey}" Margin="3,0"
                                         Command="{Binding CopyVfoBToACommand}" ToolTip="Copy VFO B to A" />
                                 <Button Content="MODE" Style="{StaticResource SoftKey}" Margin="3,0"
                                         Command="{Binding ModeCommand}" />
-                                <Button Content="BAND ▼" Style="{StaticResource SoftKey}" Margin="12,0,3,0"
+                                <Button Content="BAND " Style="{StaticResource SoftKey}" Margin="12,0,3,0"
                                         Command="{Binding BandDownCommand}" />
-                                <Button Content="BAND ▲" Style="{StaticResource SoftKey}" Margin="3,0"
+                                <Button Content="BAND " Style="{StaticResource SoftKey}" Margin="3,0"
                                         Command="{Binding BandUpCommand}" />
                                 <Button Content="{Binding SpanText}" Style="{StaticResource SoftKey}" Margin="12,0,3,0"
                                         Command="{Binding SpanCommand}" ToolTip="Sweep/scan span around the VFO" />
@@ -207,10 +207,10 @@
                                                  HorizontalAlignment="Center" VerticalAlignment="Center" />
 
                             <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,4,0,0">
-                                <Button Content="◂ STEP" Style="{StaticResource PanelButton}"
+                                <Button Content=" STEP" Style="{StaticResource PanelButton}"
                                         Command="{Binding FineDownCommand}"
                                         ToolTip="One radio dial step down (FrequencyDown)" />
-                                <Button Content="STEP ▸" Style="{StaticResource PanelButton}" Margin="6,0,0,0"
+                                <Button Content="STEP " Style="{StaticResource PanelButton}" Margin="6,0,0,0"
                                         Command="{Binding FineUpCommand}"
                                         ToolTip="One radio dial step up (FrequencyUp)" />
                             </StackPanel>
@@ -244,7 +244,7 @@
                         <TextBlock Text="SOURCE" Foreground="{StaticResource LcdDimTextBrush}" FontFamily="Consolas"
                                    VerticalAlignment="Center" DockPanel.Dock="Left" />
                         <ComboBox x:Name="AudioDeviceBox" MinWidth="240" Margin="10,0,0,0" DockPanel.Dock="Left"
-                                  ToolTip="System audio (loopback) hears whatever Windows is playing — the rig's USB audio or that YouTube video. The rest are real inputs (mics, line-in)." />
+                                  ToolTip="System audio (loopback) hears whatever Windows is playing  -  the rig's USB audio or that YouTube video. The rest are real inputs (mics, line-in)." />
                         <ToggleButton x:Name="AudioToggle" Content="START CAPTURE" Style="{StaticResource PanelToggle}"
                                       Margin="10,0,0,0" Checked="OnAudioToggle" Unchecked="OnAudioToggle"
                                       DockPanel.Dock="Left" />
@@ -284,7 +284,7 @@
                                     ToolTip="Scan the span and list active frequencies (also uses the radio's busy flag)" />
                             <Button Content="HEATMAP" Style="{StaticResource PanelButton}" Margin="8,0,0,0"
                                     Command="{Binding HeatmapCommand}" DockPanel.Dock="Left"
-                                    ToolTip="Continuous sweep passes painting frequency × time — duty-cycled stations show as dashed stripes. Esc stops. Tip: run TESTS → INITIALIZE first for faster passes." />
+                                    ToolTip="Continuous sweep passes painting frequency x time  -  duty-cycled stations show as dashed stripes. Esc stops. Tip: run TESTS -> INITIALIZE first for faster passes." />
                             <Button Content="CANCEL (Esc)" Style="{StaticResource PanelButton}" Margin="8,0,0,0"
                                     Command="{Binding CancelSweepCommand}" DockPanel.Dock="Left" />
                         </DockPanel>
@@ -299,7 +299,7 @@
                     </DockPanel>
 
                     <DockPanel Grid.Column="1">
-                        <TextBlock DockPanel.Dock="Top" Text="CHATTER — click to tune" FontFamily="Consolas"
+                        <TextBlock DockPanel.Dock="Top" Text="CHATTER  -  click to tune" FontFamily="Consolas"
                                    Foreground="{StaticResource IndicatorOnBrush}" Margin="0,0,0,6" />
                         <ListBox x:Name="ChatterList" ItemsSource="{Binding ChatterHits}"
                                  Background="{StaticResource LcdBackgroundBrush}" BorderThickness="0"

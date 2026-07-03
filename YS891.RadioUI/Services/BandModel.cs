@@ -8,7 +8,7 @@ namespace YS891.RadioUI.Services
     /// of made-up signals scattered across the 20 m band, each a Gaussian bump on a
     /// noise floor, some pulsing on and off like real traffic. Plugged into the
     /// simulator as its SignalSource it makes the virtual radio's S-meter respond
-    /// to tuning — so the sweep, chatter scan and heatmap actually find something.
+    /// to tuning  -  so the sweep, chatter scan and heatmap actually find something.
     /// </summary>
     internal sealed class BandModel
     {
@@ -59,7 +59,7 @@ namespace YS891.RadioUI.Services
             return (int)Math.Max(0, Math.Min(255, v));
         }
 
-        /// <summary>Deterministic 0..1 pseudo-noise from a frequency band and a tick — stable per (a,b), animates with tick.</summary>
+        /// <summary>Deterministic 0..1 pseudo-noise from a frequency band and a tick  -  stable per (a,b), animates with tick.</summary>
         private static double Hash(long a, int b)
         {
             unchecked

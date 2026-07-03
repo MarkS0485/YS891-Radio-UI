@@ -14,7 +14,7 @@
             <TextBlock Text="AUDIO WAVE" FontFamily="Consolas" FontSize="11"
                        Foreground="{StaticResource LcdDimTextBrush}"
                        HorizontalAlignment="Left" VerticalAlignment="Top" Margin="6,3" />
-            <TextBlock x:Name="NoAudioHint" Text="no audio — pick a device and press AUDIO"
+            <TextBlock x:Name="NoAudioHint" Text="no audio  -  pick a device and press AUDIO"
                        FontFamily="Consolas" FontSize="11"
                        Foreground="{StaticResource LcdDimTextBrush}"
                        HorizontalAlignment="Center" VerticalAlignment="Center" />

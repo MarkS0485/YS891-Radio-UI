@@ -52,8 +52,8 @@ namespace YS891.RadioUI.Views
             RetryLabel.Text = $"Timeout retries: {cat.TimeoutRetryCount}";
             _loading = false;
 
-            _onSent = frame => Trace($"→ {frame}");
-            _onReceived = frame => Trace($"← {frame}");
+            _onSent = frame => Trace($"-> {frame}");
+            _onReceived = frame => Trace($"<- {frame}");
             cat.FrameSent += _onSent;
             cat.FrameReceived += _onReceived;
         }
@@ -71,7 +71,7 @@ namespace YS891.RadioUI.Views
 
         private void Trace(string line)
         {
-            // Frame events can fire off the UI thread — marshal and cap the list.
+            // Frame events can fire off the UI thread  -  marshal and cap the list.
             Dispatcher.BeginInvoke(new Action(() =>
             {
                 if (TraceToggle.IsChecked != true) return;

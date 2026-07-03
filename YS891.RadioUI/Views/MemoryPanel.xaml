@@ -10,27 +10,27 @@
         <StackPanel Grid.Column="0" Margin="0,0,10,0">
             <TextBlock Text="CHANNEL" Foreground="{StaticResource LcdDimTextBrush}" FontFamily="Consolas" />
             <DockPanel Margin="0,4">
-                <Button Content="CH ▼" Style="{StaticResource PanelButton}" Click="OnChDown" DockPanel.Dock="Left" />
-                <Button Content="CH ▲" Style="{StaticResource PanelButton}" Click="OnChUp" DockPanel.Dock="Right" Margin="6,0,0,0" />
+                <Button Content="CH " Style="{StaticResource PanelButton}" Click="OnChDown" DockPanel.Dock="Left" />
+                <Button Content="CH " Style="{StaticResource PanelButton}" Click="OnChUp" DockPanel.Dock="Right" Margin="6,0,0,0" />
                 <TextBox x:Name="ChannelBox" Text="1" TextAlignment="Center" Margin="6,0"
                          FontFamily="Consolas" FontSize="16" />
             </DockPanel>
             <Button Content="GO TO CHANNEL" Style="{StaticResource PanelButton}" Click="OnSetChannel" Margin="0,2"
-                    ToolTip="SetMemoryChannel — selects the channel on the radio" />
+                    ToolTip="SetMemoryChannel  -  selects the channel on the radio" />
             <Button Content="READ CHANNEL" Style="{StaticResource PanelButton}" Click="OnReadChannel" Margin="0,2"
-                    ToolTip="ReadMemory — shows what's stored without touching the VFO" />
+                    ToolTip="ReadMemory  -  shows what's stored without touching the VFO" />
             <TextBlock x:Name="ChannelInfo" FontFamily="Consolas" Foreground="{StaticResource LcdAccentBrush}"
-                       Margin="0,4" Text="—" TextWrapping="Wrap" />
+                       Margin="0,4" Text=" - " TextWrapping="Wrap" />
 
             <Separator Margin="0,8" />
-            <TextBlock Text="VFO ⇄ MEMORY" Foreground="{StaticResource LcdDimTextBrush}" FontFamily="Consolas" />
+            <TextBlock Text="VFO  MEMORY" Foreground="{StaticResource LcdDimTextBrush}" FontFamily="Consolas" />
             <TextBox x:Name="TagBox" Margin="0,4" MaxLength="12"
-                     ToolTip="Optional tag stored with WRITE VFO▶MEM (max 12 chars)" />
-            <Button Content="WRITE VFO ▶ MEM (with tag)" Style="{StaticResource PanelButton}" Click="OnWriteMemory" Margin="0,2"
-                    ToolTip="WriteMemory — stores the current VFO A frequency+mode into the channel above" />
-            <Button Content="QUICK: VFO A ▶ MEM" Style="{StaticResource PanelButton}" Click="OnVfoToMem" Margin="0,2"
+                     ToolTip="Optional tag stored with WRITE VFOMEM (max 12 chars)" />
+            <Button Content="WRITE VFO  MEM (with tag)" Style="{StaticResource PanelButton}" Click="OnWriteMemory" Margin="0,2"
+                    ToolTip="WriteMemory  -  stores the current VFO A frequency+mode into the channel above" />
+            <Button Content="QUICK: VFO A  MEM" Style="{StaticResource PanelButton}" Click="OnVfoToMem" Margin="0,2"
                     ToolTip="CopyVfoAToMemory" />
-            <Button Content="MEM ▶ VFO A" Style="{StaticResource PanelButton}" Click="OnMemToVfo" Margin="0,2"
+            <Button Content="MEM  VFO A" Style="{StaticResource PanelButton}" Click="OnMemToVfo" Margin="0,2"
                     ToolTip="CopyMemoryToVfoA" />
 
             <Separator Margin="0,8" />
@@ -43,7 +43,7 @@
 
         <DockPanel Grid.Column="1">
             <DockPanel DockPanel.Dock="Top" Margin="0,0,0,6" LastChildFill="False">
-                <Button x:Name="ReadAllButton" Content="READ ALL CHANNELS (1–99)" Style="{StaticResource PanelButton}"
+                <Button x:Name="ReadAllButton" Content="READ ALL CHANNELS (1-99)" Style="{StaticResource PanelButton}"
                         Click="OnReadAll" DockPanel.Dock="Left" />
                 <TextBlock x:Name="ReadAllProgress" Foreground="{StaticResource LcdDimTextBrush}"
                            VerticalAlignment="Center" Margin="10,0" DockPanel.Dock="Left" />

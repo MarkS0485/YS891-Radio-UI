@@ -11,7 +11,7 @@ using FT891.Simulator.Morse;
 namespace YS891.RadioUI.Views
 {
     /// <summary>
-    /// CW sending, keyer memories, zero-in, voice message memory — and a live
+    /// CW sending, keyer memories, zero-in, voice message memory  -  and a live
     /// Morse decoder ported from the Demo: it fast-polls the S-meter and treats
     /// its rise/fall as keying, so it works over pure CAT on real hardware too.
     /// </summary>
@@ -112,14 +112,14 @@ namespace YS891.RadioUI.Views
         private async void OnLoadMessage(object s, RoutedEventArgs e)
         {
             int slot = (int)VoiceSlot.SelectedItem;
-            VoiceStatus.Text = $"Recording into slot {slot} — speak into the mic.";
+            VoiceStatus.Text = $"Recording into slot {slot}  -  speak into the mic.";
             await Apply($"Load voice message {slot}", c => c.LoadMessageAsync(slot, CancellationToken.None));
         }
 
         private async void OnPlayback(object s, RoutedEventArgs e)
         {
             int slot = (int)VoiceSlot.SelectedItem;
-            VoiceStatus.Text = $"Playing back slot {slot} — this transmits!";
+            VoiceStatus.Text = $"Playing back slot {slot}  -  this transmits!";
             await Apply($"Playback voice message {slot}", c => c.PlaybackAsync(slot, CancellationToken.None));
         }
 
@@ -162,7 +162,7 @@ namespace YS891.RadioUI.Views
             _decodeCts = new CancellationTokenSource();
             var ct = _decodeCts.Token;
             await _pauseMonitor(); // the decoder needs the wire to itself for clean timing
-            _report($"Morse decoder running at {wpm} wpm — watching the S-meter for keying.");
+            _report($"Morse decoder running at {wpm} wpm  -  watching the S-meter for keying.");
             try
             {
                 int peak = 0;
@@ -207,6 +207,6 @@ namespace YS891.RadioUI.Views
         }
 
         private static string Tail(string text, int max)
-            => string.IsNullOrEmpty(text) ? "—" : text.Length <= max ? text : text.Substring(text.Length - max);
+            => string.IsNullOrEmpty(text) ? " - " : text.Length <= max ? text : text.Substring(text.Length - max);
     }
 }

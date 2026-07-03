@@ -4,7 +4,7 @@
     <Border Background="{StaticResource LcdGridBrush}" CornerRadius="3" ClipToBounds="True">
         <Grid>
             <Image x:Name="Bitmap" Stretch="Fill" RenderOptions.BitmapScalingMode="NearestNeighbor" />
-            <TextBlock Text="AUDIO WATERFALL 0–5 kHz" FontFamily="Consolas" FontSize="11"
+            <TextBlock Text="AUDIO WATERFALL 0-5 kHz" FontFamily="Consolas" FontSize="11"
                        Foreground="{StaticResource LcdDimTextBrush}"
                        HorizontalAlignment="Left" VerticalAlignment="Top" Margin="6,3" />
         </Grid>

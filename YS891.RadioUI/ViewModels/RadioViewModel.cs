@@ -79,7 +79,7 @@ namespace YS891.RadioUI.ViewModels
 
         private bool _isConnected;
         private string _connectionDescription = "";
-        private string _statusMessage = "Not connected — press CONNECT.";
+        private string _statusMessage = "Not connected  -  press CONNECT.";
         private long _frequencyHz = 14_250_000;
         private OperatingMode _mode = OperatingMode.USB;
         private AgcMode _agcMode = AgcMode.Auto;
@@ -165,7 +165,7 @@ namespace YS891.RadioUI.ViewModels
         public string MoxText => _moxState == MoxState.Armed ? "CONFIRM" : "MOX";
         public bool IsMoxArmed => _moxState == MoxState.Armed;
         public long SpanHz => SpanOptionsHz[_spanIndex];
-        public string SpanText => $"SPAN ±{(SpanHz / 2 >= 1_000_000 ? $"{SpanHz / 2_000_000.0:0.#}M" : $"{SpanHz / 2_000.0:0.#}k")}";
+        public string SpanText => $"SPAN +/-{(SpanHz / 2 >= 1_000_000 ? $"{SpanHz / 2_000_000.0:0.#}M" : $"{SpanHz / 2_000.0:0.#}k")}";
         public ObservableCollection<ChatterHit> ChatterHits { get; } = new ObservableCollection<ChatterHit>();
         public bool IsChatterVisible { get => _isChatterVisible; private set => Set(ref _isChatterVisible, value); }
 
@@ -225,7 +225,7 @@ namespace YS891.RadioUI.ViewModels
         {
             if (IsConnected) await DisconnectAsync();
 
-            StatusMessage = $"Connecting to {settings}…";
+            StatusMessage = $"Connecting to {settings}...";
             RadioConnection connection = null;
             try
             {
@@ -261,7 +261,7 @@ namespace YS891.RadioUI.ViewModels
                 _monitor = monitor;
                 ConnectionDescription = connection.Description;
                 IsConnected = true;
-                StatusMessage = $"Connected — {connection.Description}.";
+                StatusMessage = $"Connected  -  {connection.Description}.";
                 _settings.SaveConnection(settings);
             }
             catch (FT891Exception ex)
@@ -301,7 +301,7 @@ namespace YS891.RadioUI.ViewModels
         {
             if (!CanOperate || IsLocked || detents == 0) return;
             long target = Math.Max(MinHz, Math.Min(MaxHz, FrequencyHz + detents * StepHz));
-            FrequencyHz = target;          // optimistic — display follows the hand
+            FrequencyHz = target;          // optimistic  -  display follows the hand
             _freqCoalescer.Request(target);
         }
 
@@ -400,7 +400,7 @@ namespace YS891.RadioUI.ViewModels
             {
                 case MoxState.Off:
                     MoxStateValue = MoxState.Armed;
-                    StatusMessage = "MOX armed — press again within 3 s to transmit.";
+                    StatusMessage = "MOX armed  -  press again within 3 s to transmit.";
                     _moxDisarmTimer.Stop();
                     _moxDisarmTimer.Start();
                     break;
@@ -409,7 +409,7 @@ namespace YS891.RadioUI.ViewModels
                     _moxDisarmTimer.Stop();
                     await _connection.Cat.SetMoxAsync(true, CancellationToken.None);
                     MoxStateValue = MoxState.Transmitting;
-                    StatusMessage = "TRANSMITTING — press MOX to return to receive.";
+                    StatusMessage = "TRANSMITTING  -  press MOX to return to receive.";
                     break;
 
                 case MoxState.Transmitting:
@@ -438,7 +438,7 @@ namespace YS891.RadioUI.ViewModels
 
         /// <summary>
         /// Continuous heatmap: sweep pass after pass until cancelled. 100 points per
-        /// pass — coarser grids step right over narrow signals between samples.
+        /// pass  -  coarser grids step right over narrow signals between samples.
         /// </summary>
         private Task RunHeatmapAsync()
             => RunScanAsync("Heatmap", null, includeBusy: false, passes: int.MaxValue);
@@ -459,7 +459,7 @@ namespace YS891.RadioUI.ViewModels
 
             IsSweeping = true;
             IsChatterVisible = false;
-            StatusMessage = $"{what} {FrequencyFormat.ToMegahertzString(low, 3)}–{FrequencyFormat.ToMegahertzString(high, 3)}… receive is interrupted.";
+            StatusMessage = $"{what} {FrequencyFormat.ToMegahertzString(low, 3)}-{FrequencyFormat.ToMegahertzString(high, 3)}... receive is interrupted.";
             _sweepCts = new CancellationTokenSource();
 
             await _monitor.StopAsync();   // the scan owns the wire
@@ -529,7 +529,7 @@ namespace YS891.RadioUI.ViewModels
 
             IsChatterVisible = ChatterHits.Count > 0;
             StatusMessage = ChatterHits.Count > 0
-                ? $"Found chatter on {ChatterHits.Count} frequencies — click one to tune."
+                ? $"Found chatter on {ChatterHits.Count} frequencies  -  click one to tune."
                 : $"No chatter above the noise floor (S-floor {floor}, threshold {threshold}).";
         }
 
@@ -630,7 +630,7 @@ namespace YS891.RadioUI.ViewModels
             {
                 case MultiParameter.AfGain:
                 case MultiParameter.RfGain:
-                    return 4;   // 0–255 ranges: coarse enough to feel responsive
+                    return 4;   // 0-255 ranges: coarse enough to feel responsive
                 default:
                     return 1;
             }

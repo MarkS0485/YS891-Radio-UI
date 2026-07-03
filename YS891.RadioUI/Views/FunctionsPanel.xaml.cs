@@ -10,7 +10,7 @@ using YS891.RadioUI.Services;
 namespace YS891.RadioUI.Views
 {
     /// <summary>
-    /// The deeper menu the real radio buries behind its F key — receiver, DSP,
+    /// The deeper menu the real radio buries behind its F key  -  receiver, DSP,
     /// transmitter and system trims, every setter wired through a latest-value-
     /// wins coalescer. Attach/Detach follows the connection.
     /// </summary>
@@ -105,7 +105,7 @@ namespace YS891.RadioUI.Views
         private async Task LoadAsync()
         {
             _loading = true;
-            _report("Reading current settings…");
+            _report("Reading current settings...");
 
             await TryLoad(async () => PreampCheck.IsChecked = await _cat.GetPreampAsync(CancellationToken.None));
             await TryLoad(async () => AttCheck.IsChecked = await _cat.GetRfAttenuatorAsync(CancellationToken.None));
@@ -134,14 +134,14 @@ namespace YS891.RadioUI.Views
             await TryLoad(async () => ScanCombo.SelectedItem = await _cat.GetScanModeAsync(CancellationToken.None));
 
             _loading = false;
-            _report("Functions ready — changes apply immediately.");
+            _report("Functions ready  -  changes apply immediately.");
         }
 
         private async Task TryLoad(Func<Task> read)
         {
             if (_cat == null) return;
             try { await read(); }
-            catch (FT891Exception) { /* radio/simulator doesn't support this one — leave default */ }
+            catch (FT891Exception) { /* radio/simulator doesn't support this one  -  leave default */ }
         }
 
         // ----- toggle/combo/button handlers -------------------------------------------

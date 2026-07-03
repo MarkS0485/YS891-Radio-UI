@@ -4,7 +4,7 @@ using System.Runtime.CompilerServices;
 
 namespace YS891.RadioUI.ViewModels
 {
-    /// <summary>Minimal INotifyPropertyChanged base — no framework dependency.</summary>
+    /// <summary>Minimal INotifyPropertyChanged base  -  no framework dependency.</summary>
     internal abstract class ObservableObject : INotifyPropertyChanged
     {
         public event PropertyChangedEventHandler PropertyChanged;

@@ -18,11 +18,11 @@
                 </Canvas>
             </Viewbox>
 
-            <!-- Frequency × time heat rows below -->
+            <!-- Frequency x time heat rows below -->
             <Image x:Name="Bitmap" Grid.Row="1" Stretch="Fill"
                    RenderOptions.BitmapScalingMode="NearestNeighbor" />
 
-            <TextBlock Grid.Row="0" Text="BAND HEATMAP — max-hold + per-pass" FontFamily="Consolas" FontSize="11"
+            <TextBlock Grid.Row="0" Text="BAND HEATMAP  -  max-hold + per-pass" FontFamily="Consolas" FontSize="11"
                        Foreground="{StaticResource LcdDimTextBrush}"
                        HorizontalAlignment="Left" VerticalAlignment="Top" Margin="6,3" />
             <TextBlock x:Name="LowLabel" Grid.Row="1" FontFamily="Consolas" FontSize="11"

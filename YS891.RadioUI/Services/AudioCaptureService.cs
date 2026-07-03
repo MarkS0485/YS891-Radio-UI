@@ -6,11 +6,11 @@ using System.Threading;
 namespace YS891.RadioUI.Services
 {
     /// <summary>
-    /// Microphone/line-in capture over winmm waveIn — no extra dependencies.
+    /// Microphone/line-in capture over winmm waveIn  -  no extra dependencies.
     /// CAT cannot carry audio: the FT-891's RX audio shows up in Windows as a USB
     /// audio device, so we capture whichever input the user picks (any mic works
     /// for testing). 22.05 kHz, 16-bit mono; <see cref="SamplesAvailable"/> fires
-    /// on a worker thread — marshal to the dispatcher before touching UI.
+    /// on a worker thread  -  marshal to the dispatcher before touching UI.
     /// </summary>
     internal sealed class AudioCaptureService : IDisposable
     {

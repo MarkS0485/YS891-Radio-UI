@@ -176,7 +176,7 @@ namespace YS891.RadioUI.Views
             {
                 if (_cat == null) break; // disconnected mid-run
                 tile.Brush = RunningBrush;
-                Detail.Text = $"Executing {tile.Name}…";
+                Detail.Text = $"Executing {tile.Name}...";
                 try
                 {
                     tile.Result = await tile.Run(cat);
@@ -189,12 +189,12 @@ namespace YS891.RadioUI.Views
                     tile.Brush = FailBrush;
                     fail++;
                 }
-                await Task.Delay(100); // deliberate cadence — let the heatmap breathe
+                await Task.Delay(100); // deliberate cadence  -  let the heatmap breathe
             }
 
             Detail.Text = fail == 0
                 ? $"Done: {pass} passed, {fail} failed of {_tiles.Count}. Click a tile for its result."
-                : $"Done: {pass} passed, {fail} failed of {_tiles.Count}. The library is trusted — red tiles point at the radio. " +
+                : $"Done: {pass} passed, {fail} failed of {_tiles.Count}. The library is trusted  -  red tiles point at the radio. " +
                   "Each failed function has a traceable electronic path; click a tile for the error detail.";
             _report($"Function tests: {pass} passed, {fail} failed.");
             RunButton.IsEnabled = true;
@@ -206,7 +206,7 @@ namespace YS891.RadioUI.Views
             var cat = _cat;
             if (cat == null) return;
             InitButton.IsEnabled = false;
-            Detail.Text = "Calibrating against this radio (10 timed round-trips)…";
+            Detail.Text = "Calibrating against this radio (10 timed round-trips)...";
             try
             {
                 int delay = await cat.InitializeLibraryAsync(10, CancellationToken.None);
@@ -225,7 +225,7 @@ namespace YS891.RadioUI.Views
         private void OnTileClick(object sender, MouseButtonEventArgs e)
         {
             if (sender is FrameworkElement el && el.DataContext is Tile tile)
-                Detail.Text = $"{tile.Name} → {tile.Result}";
+                Detail.Text = $"{tile.Name} -> {tile.Result}";
         }
     }
 }

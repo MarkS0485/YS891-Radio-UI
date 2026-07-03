@@ -11,7 +11,7 @@
         <StackPanel Grid.Column="0" Margin="0,0,10,0">
             <TextBlock Text="SEND CW" Foreground="{StaticResource LcdDimTextBrush}" FontFamily="Consolas" />
             <TextBox x:Name="CwText" Margin="0,4" FontFamily="Consolas" FontSize="14" MaxLength="50"
-                     ToolTip="Up to 50 characters — SendCw keys the radio in CW mode!" />
+                     ToolTip="Up to 50 characters  -  SendCw keys the radio in CW mode!" />
             <DockPanel LastChildFill="False">
                 <Button Content="SEND (keys the radio!)" Style="{StaticResource PanelButton}"
                         Click="OnSendCw" DockPanel.Dock="Left" />
@@ -21,7 +21,7 @@
             </DockPanel>
 
             <Separator Margin="0,10" />
-            <TextBlock Text="KEYER MEMORIES (1–5)" Foreground="{StaticResource LcdDimTextBrush}" FontFamily="Consolas" />
+            <TextBlock Text="KEYER MEMORIES (1-5)" Foreground="{StaticResource LcdDimTextBrush}" FontFamily="Consolas" />
             <Grid Margin="0,4">
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="Auto" />
@@ -38,13 +38,13 @@
 
         <!-- Voice messages -->
         <StackPanel Grid.Column="1">
-            <TextBlock Text="VOICE MESSAGE MEMORY (1–5)" Foreground="{StaticResource LcdDimTextBrush}" FontFamily="Consolas" />
+            <TextBlock Text="VOICE MESSAGE MEMORY (1-5)" Foreground="{StaticResource LcdDimTextBrush}" FontFamily="Consolas" />
             <TextBlock Text="Slot" Margin="0,6,0,0" Foreground="{StaticResource ButtonTextBrush}" />
             <ComboBox x:Name="VoiceSlot" Width="80" HorizontalAlignment="Left" />
             <DockPanel Margin="0,8,0,0" LastChildFill="False">
                 <Button Content="LOAD (record slot)" Style="{StaticResource PanelButton}" Click="OnLoadMessage"
                         DockPanel.Dock="Left"
-                        ToolTip="LoadMessage — puts the radio into record for this slot (speak into the mic)" />
+                        ToolTip="LoadMessage  -  puts the radio into record for this slot (speak into the mic)" />
                 <Button Content="PLAYBACK (keys the radio!)" Style="{StaticResource PanelButton}" Click="OnPlayback"
                         Margin="8,0,0,0" DockPanel.Dock="Left"
                         ToolTip="Playback transmits the stored voice message" />
@@ -58,7 +58,7 @@
             <DockPanel Margin="0,6,0,0" LastChildFill="False">
                 <Button Content="TUNE TO BEACON" Style="{StaticResource PanelButton}" Click="OnTuneBeacon"
                         DockPanel.Dock="Left"
-                        ToolTip="14.058 MHz CW — the built-in simulator keys a beacon there" />
+                        ToolTip="14.058 MHz CW  -  the built-in simulator keys a beacon there" />
                 <TextBlock Text="  WPM " Foreground="{StaticResource ButtonTextBrush}"
                            VerticalAlignment="Center" DockPanel.Dock="Left" />
                 <TextBox x:Name="WpmBox" Text="16" Width="40" FontFamily="Consolas"
@@ -76,11 +76,11 @@
                     <TextBlock Text="READABLE (shorthand expanded)" FontSize="10"
                                Foreground="{StaticResource LcdDimTextBrush}" FontFamily="Consolas" />
                     <TextBlock x:Name="DecodedText" FontFamily="Consolas" FontSize="13"
-                               Foreground="{StaticResource MeterGreenBrush}" TextWrapping="Wrap" Text="—" />
+                               Foreground="{StaticResource MeterGreenBrush}" TextWrapping="Wrap" Text=" - " />
                     <TextBlock Text="RAW (dits/dahs + letters)" FontSize="10" Margin="0,8,0,0"
                                Foreground="{StaticResource LcdDimTextBrush}" FontFamily="Consolas" />
                     <TextBlock x:Name="RawCode" FontFamily="Consolas" FontSize="12"
-                               Foreground="{StaticResource LcdDimTextBrush}" TextWrapping="Wrap" Text="—" />
+                               Foreground="{StaticResource LcdDimTextBrush}" TextWrapping="Wrap" Text=" - " />
                 </StackPanel>
             </Border>
         </StackPanel>

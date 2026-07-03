@@ -62,7 +62,7 @@ namespace YS891.RadioUI.Controls
             RedrawTraces();
         }
 
-        /// <summary>A sweep pass finished — commit the row and scroll down.</summary>
+        /// <summary>A sweep pass finished  -  commit the row and scroll down.</summary>
         public void CommitPass()
         {
             Array.Copy(_pixels, 0, _pixels, Cols, Cols * (Rows - 1));
@@ -93,7 +93,7 @@ namespace YS891.RadioUI.Controls
         private void Flush()
             => _bitmap.WritePixels(new Int32Rect(0, 0, Cols, Rows), _pixels, Cols * 4, 0);
 
-        /// <summary>Same colormap as the audio waterfall: blue → cyan → green → yellow → red.</summary>
+        /// <summary>Same colormap as the audio waterfall: blue -> cyan -> green -> yellow -> red.</summary>
         private static int Colormap(double v)
         {
             byte r, g, b;

@@ -47,7 +47,7 @@ namespace YS891.RadioUI.ViewModels
             }
             catch (OperationCanceledException)
             {
-                // Cancelled on purpose — nothing to report.
+                // Cancelled on purpose  -  nothing to report.
             }
             catch (FT891Exception ex)
             {

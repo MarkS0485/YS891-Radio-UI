@@ -25,12 +25,12 @@
                     ToolTip="RadioId, RadioInfo (IF), opposite VFO (OI), VFO B, transmit state" />
             <Border Background="{StaticResource LcdBackgroundBrush}" CornerRadius="4" Padding="10" Margin="0,8,0,0">
                 <TextBlock x:Name="StatusText" FontFamily="Consolas" FontSize="13"
-                           Foreground="{StaticResource LcdTextBrush}" Text="—" TextWrapping="Wrap" />
+                           Foreground="{StaticResource LcdTextBrush}" Text=" - " TextWrapping="Wrap" />
             </Border>
             <TextBlock Text="VFO B" Margin="0,12,0,2" Foreground="{StaticResource LcdDimTextBrush}" FontFamily="Consolas" />
             <DockPanel>
                 <Button Content="SET" Style="{StaticResource PanelButton}" Click="OnSetVfoB" DockPanel.Dock="Right"
-                        Margin="6,0,0,0" ToolTip="SetVfoBFrequency — accepts 7.090.000 / 7090.0 kHz / 7.09 MHz forms" />
+                        Margin="6,0,0,0" ToolTip="SetVfoBFrequency  -  accepts 7.090.000 / 7090.0 kHz / 7.09 MHz forms" />
                 <TextBox x:Name="VfoBBox" FontFamily="Consolas" FontSize="14" />
             </DockPanel>
         </StackPanel>

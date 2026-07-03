@@ -7,7 +7,7 @@ namespace YS891.RadioUI.Services
     /// <summary>
     /// "What you hear": captures the default output device via WASAPI loopback,
     /// so the views can analyse whatever Windows is playing (the rig's USB audio,
-    /// a YouTube video, anything). Hand-rolled COM interop — still no packages.
+    /// a YouTube video, anything). Hand-rolled COM interop  -  still no packages.
     /// Output is normalised to 16-bit mono at ~22.05 kHz to match the mic path.
     /// </summary>
     internal sealed class WasapiLoopbackCapture : IDisposable

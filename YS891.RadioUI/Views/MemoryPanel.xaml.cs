@@ -8,7 +8,7 @@ using FT891.Core;
 
 namespace YS891.RadioUI.Views
 {
-    /// <summary>Memory channel operations — the full set the library exposes.</summary>
+    /// <summary>Memory channel operations  -  the full set the library exposes.</summary>
     public partial class MemoryPanel : UserControl
     {
         private sealed class ChannelRow
@@ -89,14 +89,14 @@ namespace YS891.RadioUI.Views
                 long hz = await c.GetVfoAFrequencyAsync(CancellationToken.None);
                 var mode = await c.GetModeAsync(CancellationToken.None);
                 await c.WriteMemoryAsync(Channel, hz, mode, TagBox.Text ?? "", CancellationToken.None);
-                ChannelInfo.Text = $"ch {Channel}: ← {FrequencyFormat.ToFormattedString(hz)} {mode}";
+                ChannelInfo.Text = $"ch {Channel}: <- {FrequencyFormat.ToFormattedString(hz)} {mode}";
             });
 
         private async void OnVfoToMem(object s, RoutedEventArgs e)
-            => await Apply("VFO A → memory", c => c.CopyVfoAToMemoryAsync(CancellationToken.None));
+            => await Apply("VFO A -> memory", c => c.CopyVfoAToMemoryAsync(CancellationToken.None));
 
         private async void OnMemToVfo(object s, RoutedEventArgs e)
-            => await Apply("Memory → VFO A", c => c.CopyMemoryToVfoAAsync(CancellationToken.None));
+            => await Apply("Memory -> VFO A", c => c.CopyMemoryToVfoAAsync(CancellationToken.None));
 
         private async void OnQmbStore(object s, RoutedEventArgs e)
             => await Apply("QMB store", c => c.StoreToQuickMemoryBankAsync(CancellationToken.None));
@@ -114,7 +114,7 @@ namespace YS891.RadioUI.Views
             {
                 for (int ch = 1; ch <= 99 && _cat != null; ch++)
                 {
-                    ReadAllProgress.Text = $"reading {ch}/99…";
+                    ReadAllProgress.Text = $"reading {ch}/99...";
                     try
                     {
                         var info = await cat.ReadMemoryAsync(ch, CancellationToken.None);
@@ -128,7 +128,7 @@ namespace YS891.RadioUI.Views
                     }
                     catch (FT891Exception)
                     {
-                        // Empty/invalid channel — skip it.
+                        // Empty/invalid channel  -  skip it.
                     }
                 }
                 ReadAllProgress.Text = $"{_rows.Count} programmed channels.";

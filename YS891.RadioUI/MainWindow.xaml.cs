@@ -44,7 +44,7 @@ namespace YS891.RadioUI
             _vm.SweepPassStarted += Heatmap.CommitPass;
             _vm.SweepEnded += () => { Scope.EndSweep(); BigScope.EndSweep(); Heatmap.CommitPass(); };
 
-            // Audio pipeline: capture (worker thread) → dispatcher → analyzer → views.
+            // Audio pipeline: capture (worker thread) -> dispatcher -> analyzer -> views.
             WaveView.ShowIdle();
             _audio.SamplesAvailable += samples => Dispatcher.BeginInvoke(new Action(() => _analyzer.Push(samples)));
             _analyzer.WaveformBlock += WaveView.AddSamples;
@@ -58,7 +58,7 @@ namespace YS891.RadioUI
 
             foreach (var name in AudioSource.GetDeviceNames())
                 AudioDeviceBox.Items.Add(name);
-            AudioDeviceBox.SelectedIndex = 0; // loopback — hears whatever is playing
+            AudioDeviceBox.SelectedIndex = 0; // loopback  -  hears whatever is playing
 
             foreach (BandSelect band in Enum.GetValues(typeof(BandSelect)))
                 BandCombo.Items.Add(band);
@@ -168,7 +168,7 @@ namespace YS891.RadioUI
         private void OnDiscoToggle(object sender, RoutedEventArgs e)
             => Disco.Visibility = DiscoToggle.IsChecked == true ? Visibility.Visible : Visibility.Collapsed;
 
-        /// <summary>A disco track started — make sure loopback capture is feeding the lights.</summary>
+        /// <summary>A disco track started  -  make sure loopback capture is feeding the lights.</summary>
         private void EnsureLoopbackCapture()
         {
             if (_audio.IsRunning) return;

@@ -52,7 +52,7 @@
                     <TextBlock x:Name="ClarLabel" Text="Offset 0 Hz" />
                     <Slider x:Name="ClarSlider" Minimum="-3000" Maximum="3000" TickFrequency="10" />
                     <StackPanel Orientation="Horizontal" Margin="0,4,0,0">
-                        <Button Content="CLAR −10" Style="{StaticResource PanelButton}" Click="OnClarDown" Margin="0,0,4,0" />
+                        <Button Content="CLAR -10" Style="{StaticResource PanelButton}" Click="OnClarDown" Margin="0,0,4,0" />
                         <Button Content="CLAR +10" Style="{StaticResource PanelButton}" Click="OnClarUp" Margin="0,0,4,0" />
                         <Button Content="CLEAR" Style="{StaticResource PanelButton}" Click="OnClarClear" />
                     </StackPanel>
@@ -89,7 +89,7 @@
                     <Slider x:Name="VoxDelaySlider" />
                     <TextBlock Text="Antenna tuner" Margin="0,6,0,0" />
                     <ComboBox x:Name="TunerCombo" SelectionChanged="OnTuner"
-                              ToolTip="START keys the radio briefly to tune — dummy load or clear frequency!" />
+                              ToolTip="START keys the radio briefly to tune  -  dummy load or clear frequency!" />
                     <TextBlock Text="Repeater shift" Margin="0,6,0,0" />
                     <ComboBox x:Name="ShiftCombo" SelectionChanged="OnShift"
                               ToolTip="Shift direction over CAT; the offset magnitude is a radio menu setting, not a CAT parameter." />
@@ -106,14 +106,14 @@
                     <Slider x:Name="DimmerSlider" />
                     <CheckBox x:Name="FastStepCheck" Content="Fast step" Click="OnFastStep" />
                     <CheckBox x:Name="AutoInfoCheck" Content="Auto information (AI)" Click="OnAutoInfo"
-                              ToolTip="Radio pushes unsolicited state frames — the library normally polls instead" />
+                              ToolTip="Radio pushes unsolicited state frames  -  the library normally polls instead" />
                     <TextBlock Text="Scan" Margin="0,6,0,0" />
                     <ComboBox x:Name="ScanCombo" SelectionChanged="OnScan"
                               ToolTip="Up/Down starts the radio scanning from the current frequency" />
                     <Separator Margin="0,10" />
                     <Button Content="POWER OFF RADIO" Style="{StaticResource PanelButton}"
                             Click="OnPowerOff"
-                            ToolTip="Sends PS0 — the radio switches off. You'll need the front button (or PS1 over a kept-alive port) to wake it." />
+                            ToolTip="Sends PS0  -  the radio switches off. You'll need the front button (or PS1 over a kept-alive port) to wake it." />
                 </StackPanel>
             </GroupBox>
         </Grid>

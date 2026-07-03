@@ -7,7 +7,7 @@ namespace YS891.RadioUI.Controls
 {
     /// <summary>
     /// Scrolling audio waterfall: newest FFT line at the top, classic
-    /// blue→cyan→green→yellow→red colormap, 0–5 kHz across the width.
+    /// blue->cyan->green->yellow->red colormap, 0-5 kHz across the width.
     /// </summary>
     public partial class WaterfallView
     {
@@ -49,7 +49,7 @@ namespace YS891.RadioUI.Controls
         private void Flush()
             => _bitmap.WritePixels(new Int32Rect(0, 0, Cols, Rows), _pixels, Cols * 4, 0);
 
-        /// <summary>0–1 → BGRA: deep blue, cyan, green, yellow, red, white-hot.</summary>
+        /// <summary>0-1 -> BGRA: deep blue, cyan, green, yellow, red, white-hot.</summary>
         private static int Colormap(double v)
         {
             byte r, g, b;

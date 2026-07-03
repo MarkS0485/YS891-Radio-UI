@@ -5,7 +5,7 @@ using System.Windows.Data;
 
 namespace YS891.RadioUI.Converters
 {
-    /// <summary>True → Visible, false → the configured fallback (default Collapsed).</summary>
+    /// <summary>True -> Visible, false -> the configured fallback (default Collapsed).</summary>
     internal sealed class BoolToVisibilityConverter : IValueConverter
     {
         public Visibility WhenFalse { get; set; } = Visibility.Collapsed;

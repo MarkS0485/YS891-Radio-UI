@@ -7,7 +7,7 @@ namespace YS891.RadioUI.Controls
 {
     /// <summary>
     /// 1980s-style bar spectrum analyzer: green bars, amber tops, falling red
-    /// peak-hold caps. Shows 0–5 kHz of the channel audio.
+    /// peak-hold caps. Shows 0-5 kHz of the channel audio.
     /// </summary>
     public partial class SpectrumView
     {

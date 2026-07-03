@@ -5,7 +5,7 @@ namespace YS891.RadioUI.Services
     /// <summary>
     /// Stops monitor echoes from fighting in-flight user input. While a write is
     /// pending, every report is ignored. Just after the last write completes, a
-    /// poll that read the radio *before* our write landed may still arrive — so
+    /// poll that read the radio *before* our write landed may still arrive  -  so
     /// for a couple of events we distrust reports that differ from what we wrote,
     /// and accept as soon as the radio confirms our value (or the window expires,
     /// which lets genuine radio-side changes through).
@@ -40,7 +40,7 @@ namespace YS891.RadioUI.Services
                 if (_hasWritten && EqualityComparer<T>.Default.Equals(reported, _lastWritten))
                 {
                     _settleEvents = 0;
-                    return false; // radio confirmed our value — back to normal
+                    return false; // radio confirmed our value  -  back to normal
                 }
                 _settleEvents--;
                 return true; // stale pre-write poll

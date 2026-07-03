@@ -6,8 +6,8 @@ using FT891.Core;
 namespace YS891.RadioUI.Controls
 {
     /// <summary>
-    /// Segmented S-meter: lit segments track the raw 0–255 reading with a
-    /// green→amber→red ramp, labelled via <see cref="MeterScale.FormatSMeter"/>.
+    /// Segmented S-meter: lit segments track the raw 0-255 reading with a
+    /// green->amber->red ramp, labelled via <see cref="MeterScale.FormatSMeter"/>.
     /// </summary>
     public partial class SMeterBar
     {
@@ -45,7 +45,7 @@ namespace YS891.RadioUI.Controls
             Render();
         }
 
-        /// <summary>Raw S-meter reading, 0–255.</summary>
+        /// <summary>Raw S-meter reading, 0-255.</summary>
         public int Value
         {
             get => (int)GetValue(ValueProperty);

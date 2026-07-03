@@ -40,7 +40,7 @@ namespace YS891.RadioUI.Controls
             };
         }
 
-        /// <summary>Feed one live S-meter sample (raw 0–255).</summary>
+        /// <summary>Feed one live S-meter sample (raw 0-255).</summary>
         public void AddSample(int raw)
         {
             if (_history.Count >= HistoryLength) _history.Dequeue();

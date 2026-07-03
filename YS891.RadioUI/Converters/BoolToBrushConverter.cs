@@ -5,7 +5,7 @@ using System.Windows.Media;
 
 namespace YS891.RadioUI.Converters
 {
-    /// <summary>True → <see cref="OnBrush"/>, false → <see cref="OffBrush"/>.</summary>
+    /// <summary>True -> <see cref="OnBrush"/>, false -> <see cref="OffBrush"/>.</summary>
     internal sealed class BoolToBrushConverter : IValueConverter
     {
         public Brush OnBrush { get; set; } = Brushes.OrangeRed;

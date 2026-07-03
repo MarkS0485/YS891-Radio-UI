@@ -6,7 +6,7 @@
             <Viewbox Stretch="Fill">
                 <Canvas x:Name="Plot" Width="480" Height="120" Background="Transparent" />
             </Viewbox>
-            <TextBlock Text="AUDIO SPECTRUM 0–5 kHz" FontFamily="Consolas" FontSize="11"
+            <TextBlock Text="AUDIO SPECTRUM 0-5 kHz" FontFamily="Consolas" FontSize="11"
                        Foreground="{StaticResource LcdDimTextBrush}"
                        HorizontalAlignment="Left" VerticalAlignment="Top" Margin="6,3" />
         </Grid>

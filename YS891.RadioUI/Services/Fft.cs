@@ -2,7 +2,7 @@ using System;
 
 namespace YS891.RadioUI.Services
 {
-    /// <summary>Radix-2 FFT with a Hann window — enough DSP for a front panel.</summary>
+    /// <summary>Radix-2 FFT with a Hann window  -  enough DSP for a front panel.</summary>
     internal static class Fft
     {
         /// <summary>

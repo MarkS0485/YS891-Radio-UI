@@ -13,7 +13,7 @@ namespace YS891.RadioUI.Controls
     /// <summary>
     /// Disco mode, vintage 1986: flat-colour lights spawned at random, a strobing
     /// wash, a light-up dance floor and a scrolling marquee. No gradients, no
-    /// easing, no taste — that's the point. A crude energy-spike beat detector
+    /// easing, no taste  -  that's the point. A crude energy-spike beat detector
     /// makes everything slam on the beat when audio capture is running, and the
     /// DJ booth plays any MP3/WAV through the speakers (start loopback capture
     /// in AUDIO LAB and the lights dance to the track).
@@ -41,7 +41,7 @@ namespace YS891.RadioUI.Controls
         private int _beat;
         private bool _trackLoaded;
 
-        /// <summary>Raised when a track starts — the host should start loopback capture.</summary>
+        /// <summary>Raised when a track starts  -  the host should start loopback capture.</summary>
         public event Action TrackStarted;
 
         public DiscoOverlay()
@@ -85,7 +85,7 @@ namespace YS891.RadioUI.Controls
         }
 
         /// <summary>
-        /// Audio RMS 0–1 from the analyzer (~20×/s). Drives the light intensity and
+        /// Audio RMS 0-1 from the analyzer (~20x/s). Drives the light intensity and
         /// the beat detector: a spike well above the rolling average is a beat.
         /// </summary>
         public void SetLevel(double level)
@@ -179,9 +179,9 @@ namespace YS891.RadioUI.Controls
             _player.Open(new Uri(dialog.FileName));
             _player.Play();
             _trackLoaded = true;
-            NowPlaying.Text = $"♫ {System.IO.Path.GetFileNameWithoutExtension(dialog.FileName).ToUpperInvariant()}";
+            NowPlaying.Text = $" {System.IO.Path.GetFileNameWithoutExtension(dialog.FileName).ToUpperInvariant()}";
             StopTrack.Visibility = Visibility.Visible;
-            TrackStarted?.Invoke(); // host starts loopback capture → lights hear the music
+            TrackStarted?.Invoke(); // host starts loopback capture -> lights hear the music
         }
 
         private void OnStopTrack(object sender, RoutedEventArgs e)

@@ -51,7 +51,7 @@ namespace YS891.RadioUI.Services
 
                 case ConnectionKind.BuiltInSimulator:
                     // A silent SimulatorServer answers every command but its S-meter
-                    // is stuck at zero — so give it an ether: the ported Demo band
+                    // is stuck at zero  -  so give it an ether: the ported Demo band
                     // model (six 20 m stations) plus a decodable CW beacon, exactly
                     // how FT891.Demo wires its simulator.
                     var band = new BandModel();

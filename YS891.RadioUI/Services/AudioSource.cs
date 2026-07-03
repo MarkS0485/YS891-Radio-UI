@@ -5,8 +5,8 @@ namespace YS891.RadioUI.Services
 {
     /// <summary>
     /// One front door for audio: device 0 is always "System audio (what you hear)"
-    /// via WASAPI loopback — the right choice when the rig (or a YouTube video) is
-    /// playing through the speakers — and the rest are real input devices via
+    /// via WASAPI loopback  -  the right choice when the rig (or a YouTube video) is
+    /// playing through the speakers  -  and the rest are real input devices via
     /// waveIn. Both paths deliver 16-bit mono at ~22.05 kHz.
     /// </summary>
     internal sealed class AudioSource : IDisposable

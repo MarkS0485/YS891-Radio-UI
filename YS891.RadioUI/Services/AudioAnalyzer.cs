@@ -21,7 +21,7 @@ namespace YS891.RadioUI.Services
         /// <summary>Linear FFT magnitudes, FftSize/2 bins at ~10.8 Hz/bin.</summary>
         public event Action<double[]> SpectrumFrame;
 
-        /// <summary>RMS level 0–1 of the latest block.</summary>
+        /// <summary>RMS level 0-1 of the latest block.</summary>
         public event Action<double> Level;
 
         public void Push(short[] samples)

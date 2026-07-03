@@ -8,7 +8,7 @@ namespace YS891.RadioUI.Controls
 {
     /// <summary>
     /// A skeuomorphic rotary knob. Drag it round (angle tracking from the knob
-    /// centre) or use the mouse wheel; every ~10° emits one signed detent via
+    /// centre) or use the mouse wheel; every ~10 deg emits one signed detent via
     /// <see cref="DetentChanged"/>, so a fast spin can't flood the consumer.
     /// </summary>
     public partial class RotaryDial

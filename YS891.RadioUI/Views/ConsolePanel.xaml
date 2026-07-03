@@ -13,14 +13,14 @@
                 <Button Content="SEND" Style="{StaticResource PanelButton}" Click="OnSendRaw" DockPanel.Dock="Right"
                         Margin="6,0,0,0" />
                 <TextBox x:Name="RawBox" FontFamily="Consolas" FontSize="14" Text="ID;"
-                         ToolTip="A raw CAT frame, e.g. ID; or FA014250000; — the library handles the read" />
+                         ToolTip="A raw CAT frame, e.g. ID; or FA014250000;  -  the library handles the read" />
             </DockPanel>
             <TextBlock Text="Expected response bytes (-1 = auto via CatSpec)" Margin="0,4,0,0"
                        Foreground="{StaticResource ButtonTextBrush}" FontSize="11" />
             <TextBox x:Name="ExpectedBox" Text="-1" Width="60" HorizontalAlignment="Left" FontFamily="Consolas" />
             <Border Background="{StaticResource LcdBackgroundBrush}" CornerRadius="4" Padding="8" Margin="0,8,0,0">
                 <TextBlock x:Name="RawResult" FontFamily="Consolas" FontSize="13"
-                           Foreground="{StaticResource LcdTextBrush}" Text="—" TextWrapping="Wrap" />
+                           Foreground="{StaticResource LcdTextBrush}" Text=" - " TextWrapping="Wrap" />
             </Border>
             <Button Content="SHOW LAST RESPONSE BYTES (hex)" Style="{StaticResource PanelButton}"
                     Click="OnShowBytes" Margin="0,6,0,0" />

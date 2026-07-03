@@ -7,7 +7,7 @@ namespace YS891.RadioUI.Services
     /// <summary>
     /// Latest-value-wins dispatcher for high-rate inputs (dial detents, knob turns).
     /// At most one write is in flight; intermediate values are discarded so the wire
-    /// never lags behind the user's hand. Runs entirely on the UI thread — only the
+    /// never lags behind the user's hand. Runs entirely on the UI thread  -  only the
     /// awaited CAT call yields.
     /// </summary>
     internal sealed class CommandCoalescer
@@ -23,7 +23,7 @@ namespace YS891.RadioUI.Services
             _reportError = reportError ?? throw new ArgumentNullException(nameof(reportError));
         }
 
-        /// <summary>True while a write is in flight or queued — used by echo guards.</summary>
+        /// <summary>True while a write is in flight or queued  -  used by echo guards.</summary>
         public bool IsBusy => _busy || _pending.HasValue;
 
         /// <summary>The last value handed to the worker (or queued for it).</summary>

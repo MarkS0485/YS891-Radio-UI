@@ -45,7 +45,7 @@ namespace YS891.RadioUI.Views
             {
                 if (ComPortBox.SelectedItem is not string port)
                 {
-                    ShowValidation("No COM port selected — is the radio's USB cable plugged in?");
+                    ShowValidation("No COM port selected  -  is the radio's USB cable plugged in?");
                     return;
                 }
                 Result = new ConnectionSettings { Kind = ConnectionKind.Serial, ComPort = port };
